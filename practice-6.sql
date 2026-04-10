@@ -16,3 +16,9 @@
 -- | Burnside               | 10       |
 
 
+-- My Answer:
+SELECT listings.neighborhood, count(reviews.id)
+--- We want to pull neighborhood, and the total reviews associated with listing
+FROM listings INNER JOIN reviews ON listings.id = reviews.listing_id
+GROUP BY neighborhood
+ORDER BY listings.neighborhood ASC;

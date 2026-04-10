@@ -13,3 +13,8 @@
 -- +-------------------------------------+----------+
 
 
+-- My ANSWER:
+SELECT property_type, count(property_type) FROM listings
+WHERE neighborhood = "Hyde Park"
+GROUP BY property_type
+ORDER BY property_type ASC;

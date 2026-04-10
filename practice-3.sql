@@ -12,4 +12,10 @@
 -- | Belmont Cragin         |
 -- | Beverly                |
 
+-- MY ANSWER:
+.header on
+.mode column on
 
+SELECT neighborhood FROM listings
+GROUP BY neighborhood
+ORDER BY neighborhood ASC;

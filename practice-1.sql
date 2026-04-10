@@ -4,4 +4,5 @@
 -- | 302750   |
 -- +----------+
 
-
+-- My Answer:
+SELECT Count(*) FROM reviews;
